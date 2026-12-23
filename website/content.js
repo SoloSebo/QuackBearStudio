@@ -119,8 +119,8 @@ window.SITE = {
     "header": "img/header.mp4",
     "headerStill": "img/header-still.jpg",
     "headline": {
-      "en": "Games and software and more for everyone",
-      "fr": "Des jeux, des logiciels et bien plus pour tout le monde"
+      "en": "Games and software for everyone",
+      "fr": "Des jeux, des logiciels pour tout le monde"
     },
     "welcomeTitle": {
       "en": "Welcome! I'm glad you've stopped by my little corner of the internet.",
@@ -217,38 +217,6 @@ window.SITE = {
     }
   },
   "projects": [
-    {
-      "slug": "wizards-always-learn",
-      "type": "game",
-      "title": "Wizards Always Learn",
-      "tagline": {
-        "en": "",
-        "fr": ""
-      },
-      "icon": "img/home-1.png",
-      "status": "wip",
-      "year": "",
-      "body": {
-        "en": "",
-        "fr": ""
-      },
-      "background": {
-        "en": "",
-        "fr": ""
-      },
-      "tools": {
-        "en": "",
-        "fr": ""
-      },
-      "release": {
-        "en": "",
-        "fr": ""
-      },
-      "links": [],
-      "screenshots": [],
-      "video": "",
-      "privacy": ""
-    },
     {
       "slug": "potato-dash",
       "type": "game",
@@ -418,18 +386,18 @@ window.SITE = {
       },
       "icon": "img/home-5.png",
       "status": "live",
-      "year": "",
+      "year": "2027",
       "body": {
         "en": "**Protect The King is a fast 2D multiplayer arena where your army is your weapon.**\n\nYou start alone. Run through the map and recruit wandering knights, and your army grows with every one you pick up. Then take on other kings:\n\n- **Bigger army wins.** When kings or knights clash, the larger army comes out on top. If both sides are equal, both fall. Grow fast, but don't get greedy.\n- **Command your troops.** Switch formations on the fly to charge, surround or defend. Your army answers with a battle shout and a stomp.\n- **Grab weapons.** Arrows, ballistas and catapults spawn around the map. Aim a catapult shot and watch the rock arc across the arena before it lands.\n- **Ride for your life.** Call your horse for a short burst of speed to dodge a fight or chase a rival.\n- **Make it yours.** Customize your king with crowns, heads, body colors and weapon skins, or hit Random.\n- **Chase the leaderboard.** Slay kings, crush knight chains and string kills together for streaks. Dying resets your streak.\n\nMatches are short and chaotic, and one good clash can swing the whole game. A quick tutorial gets you started in under a minute.\n\n## Controls\n\n- PC: move with the keyboard and aim and fire with the mouse.\n- Mobile: use the on-screen joystick and tap to fire.\n\nJoin a game from the menu, or host a private match for your friends.",
         "fr": "**Protect The King est une arène multijoueur 2D au rythme rapide où votre armée est votre arme.**\n\nVous commencez seul. Parcourez la carte et recrutez les chevaliers errants : votre armée grossit à chaque nouvelle recrue. Affrontez ensuite les autres rois :\n\n- **La plus grande armée gagne.** Quand des rois ou des chevaliers s'affrontent, l'armée la plus nombreuse l'emporte. Si les deux camps sont égaux, les deux tombent. Grandissez vite, mais ne soyez pas trop gourmand.\n- **Commandez vos troupes.** Changez de formation à la volée pour charger, encercler ou défendre. Votre armée répond par un cri de guerre en tapant du pied.\n- **Ramassez des armes.** Des flèches, des balistes et des catapultes apparaissent sur la carte. Visez avec une catapulte et regardez le rocher traverser l'arène avant de retomber.\n- **Galopez pour survivre.** Appelez votre cheval pour une brève pointe de vitesse, afin d'éviter un combat ou de poursuivre un rival.\n- **Personnalisez votre roi.** Couronnes, têtes, couleurs du corps et habillages d'armes, ou laissez faire le bouton Aléatoire.\n- **Grimpez au classement.** Terrassez des rois, brisez les chaînes de chevaliers et enchaînez les éliminations. Mourir remet votre série à zéro.\n\nLes parties sont courtes et chaotiques, et un seul bon affrontement peut tout renverser. Un tutoriel rapide vous lance en moins d'une minute.\n\n## Commandes\n\n- PC : déplacez-vous avec le clavier, visez et tirez avec la souris.\n- Mobile : utilisez la manette à l'écran et touchez pour tirer.\n\nRejoignez une partie depuis le menu, ou créez une partie privée pour vos amis."
       },
       "background": {
-        "en": "",
-        "fr": ""
+        "en": "I made this a few years ago, however I got stuck with the multiplayer part. With the help of Claude and Unity Claude Plugin, I was able to complete my dream of making a simple multiplayer game.",
+        "fr": "J'ai créé ce jeu il y a quelques années, lorsque Unity a lancé ses services multijoueurs. Grâce à l'aide de Claude et au plugin Unity Claude, j'ai pu réaliser mon rêve : créer un jeu multijoueur simple."
       },
       "tools": {
-        "en": "",
-        "fr": ""
+        "en": "Unity,\nUnity Leaderboards,\nUnity Multiplayer Services,\nUnity In-App-Purchase",
+        "fr": "Unity\nUnity Leaderboards\nUnity Multiplayer Services"
       },
       "release": {
         "en": "",

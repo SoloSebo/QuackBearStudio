@@ -218,6 +218,38 @@ window.SITE = {
   },
   "projects": [
     {
+      "slug": "wizards-always-learn",
+      "type": "game",
+      "title": "Wizards Always Learn",
+      "tagline": {
+        "en": "",
+        "fr": ""
+      },
+      "icon": "img/home-1.png",
+      "status": "wip",
+      "year": "",
+      "body": {
+        "en": "",
+        "fr": ""
+      },
+      "background": {
+        "en": "",
+        "fr": ""
+      },
+      "tools": {
+        "en": "",
+        "fr": ""
+      },
+      "release": {
+        "en": "",
+        "fr": ""
+      },
+      "links": [],
+      "screenshots": [],
+      "video": "",
+      "privacy": ""
+    },
+    {
       "slug": "potato-dash",
       "type": "game",
       "title": "Potato Dash",
