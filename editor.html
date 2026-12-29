@@ -48,10 +48,10 @@ legend{font-weight:700;padding:0 6px}
   <div id="form"></div>
   <div class="view">
     <div class="tools"><strong>Preview</strong> <button data-l="en">EN</button><button data-l="fr">FR</button><span class="hint">updates as you type</span></div>
-    <iframe id="frame" src="website/index.html?preview=1" title="Preview"></iframe>
+    <iframe id="frame" src="index.html?preview=1" title="Preview"></iframe>
   </div>
 </div>
-<script src="website/content.js"></script>
+<script src="content.js"></script>
 <script>
 "use strict";
 let data = window.SITE, folder = null, dirty = false, lang = "en", tab = "home";
@@ -116,7 +116,7 @@ function picture(box, label, obj, key, extra, changed) {
   const show = () => {
     const p = obj[key], isVid = /\.(mp4|webm)$/i.test(p || "");
     img.hidden = !p || isVid; vid.hidden = !p || !isVid;
-    if (p) (isVid ? vid : img).src = pending[p] ? pending[p].url : "website/" + p;
+    if (p) (isVid ? vid : img).src = pending[p] ? pending[p].url : p;
   };
   const file = el("input", { type: "file", accept: "image/png,image/jpeg,image/gif,image/webp" + (extra ? "," + extra : "") });
   file.onchange = async () => {
@@ -258,7 +258,7 @@ async function write(dir, name, content) {
   const w = await (await dir.getFileHandle(name, { create: true })).createWritable();
   await w.write(content); await w.close();
 }
-const original = JSON.stringify(window.SITE);      // what is in the "website" folder next to this editor
+const original = JSON.stringify(window.SITE);      // what is in the folder that holds this editor
 function tell(msg) { say(msg); alert(msg); }
 async function openFolder() {
   if (!window.showDirectoryPicker) { tell("NOT SAVED. This browser cannot open folders. Open editor.html with Chrome or Edge."); return false; }
@@ -266,9 +266,9 @@ async function openFolder() {
     const dir = await showDirectoryPicker({ mode: "readwrite" });
     let current;
     try { current = await (await (await dir.getFileHandle("content.js")).getFile()).text(); }
-    catch (e) { tell("That folder has no content.js. Choose the folder named “website”."); return false; }
+    catch (e) { tell("That folder has no content.js. Choose the folder that holds editor.html."); return false; }
     if (JSON.stringify(parse(current)) !== original &&
-        !confirm("This may not be the “website” folder next to this editor: its content is different. If you save there, you will not see the changes when you reopen this editor. Use this folder anyway?")) return false;
+        !confirm("This may not be the folder that holds this editor: its content is different. If you save there, you will not see the changes when you reopen this editor. Use this folder anyway?")) return false;
     if (!dirty) data = parse(current);
     folder = dir; draw_all(); send();
     say("Website folder opened. Make your changes, then press “Save changes”.");
@@ -286,7 +286,7 @@ $("#save").onclick = async () => {
     for (const p of added) await write(img, p.slice(4), pending[p].blob);
     await write(folder, "content.js", fileText());
     dirty = false;
-    tell("Saved. Now upload to your web host: content.js" + (added.length ? " and these new pictures in the img folder: " + added.map(p => p.slice(4)).join(", ") : "") + ".");
+    tell("Saved. To publish, commit and push to GitHub: content.js" + (added.length ? " and these new pictures in the img folder: " + added.map(p => p.slice(4)).join(", ") : "") + ".");
   } catch (e) { tell("NOT SAVED: " + e.message); }
 };
 function download(blob, name) {
@@ -298,12 +298,12 @@ $("#download").onclick = () => {
   download(new Blob([fileText()], { type: "text/javascript" }), "content.js");
   added.forEach(p => download(pending[p].blob, p.slice(4)));
   dirty = false;
-  say("Downloaded content.js" + (added.length ? ` and ${added.length} picture(s). Put pictures in the img folder.` : ". It replaces the one in your website folder."));
+  say("Downloaded content.js" + (added.length ? ` and ${added.length} picture(s). Put pictures in the img folder.` : ". It replaces the one next to editor.html."));
 };
 addEventListener("beforeunload", e => { if (dirty) e.preventDefault(); });
 
-if (data) { draw_all(); say("Press “1. Open website folder” and choose the folder named “website”. Then edit on the left and watch the preview on the right."); }
-else say("Could not load website/content.js. Keep editor.html next to the “website” folder.");
+if (data) { draw_all(); say("Press “1. Open website folder” and choose the folder that holds editor.html. Then edit on the left and watch the preview on the right."); }
+else say("Could not load content.js. Keep editor.html in the same folder as content.js.");
 </script>
 </body>
 </html>
