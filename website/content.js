@@ -384,7 +384,7 @@ window.SITE = {
         "en": "Your army is your weapon",
         "fr": "Votre armée est votre arme"
       },
-      "icon": "img/home-5.png",
+      "icon": "img/protect-the-king-icon.png",
       "status": "live",
       "year": "2027",
       "body": {
@@ -411,7 +411,7 @@ window.SITE = {
       ],
       "screenshots": [
         {
-          "img": "img/protect-the-king-7.png",
+          "img": "img/protect-the-king-cover.png",
           "caption": {
             "en": "Protect The King",
             "fr": "Protect The King"
