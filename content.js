@@ -461,15 +461,15 @@ window.SITE = {
       "type": "game",
       "title": "LuminoMemo",
       "tagline": {
-        "en": "A colorful memory trainer",
-        "fr": "Un entraîneur de mémoire tout en couleurs"
+        "en": "Memorize the colour pattern and rebuild it fast",
+        "fr": "Mémorisez le motif de couleurs et reproduisez-le vite"
       },
-      "icon": "img/home-6.png",
+      "icon": "img/luminomemo-icon.png",
       "status": "live",
       "year": "",
       "body": {
-        "en": "Challenge your brain with this memory trainer. Luminomemo is a unique twist on an old classic.\n\nThe object is to replicate the tile pattern that is shown. The better you get, the harder the game! From the initial 4-tile board to a possible 16-tile board (if you make it that far), study the color sequence and tap away in this color frenzy! The faster you accomplish each level, the more points you score.\n\nForgot the pattern or tile color? You can peek, but watch out: the board will reset.\n\nHave fun working out your brain with Luminomemo!",
-        "fr": "Mettez votre cerveau au défi avec cet entraîneur de mémoire. Luminomemo est une version originale d'un grand classique.\n\nLe but est de reproduire la séquence de tuiles qui s'affiche. Plus vous devenez bon, plus le jeu devient difficile ! Du plateau initial de 4 tuiles jusqu'à un plateau possible de 16 tuiles (si vous allez jusque-là), étudiez la séquence de couleurs et tapez dans cette frénésie de couleurs ! Plus vous terminez chaque niveau rapidement, plus vous marquez de points.\n\nVous avez oublié la séquence ou la couleur d'une tuile ? Vous pouvez jeter un coup d'œil, mais attention : le plateau sera réinitialisé.\n\nAmusez-vous à faire travailler votre cerveau avec Luminomemo !"
+        "en": "Luminomemo is a fast, colourful memory puzzle. Study the pattern, then recreate it before the clock runs out.\n\n## How it works\n\n- A grid of coloured cubes is shown for a few seconds. Memorise it.\n- The cubes go blank. Tap each one to cycle through the colours and rebuild the pattern.\n- Not sure? Use Peek to look at the pattern again (the timer keeps running).\n- Match it in time to score points and move up a level. Faster matches score more.\n\n## Features\n\n- Grids that grow from 2x2 up to 4x4 as you level up\n- Four vivid cube colours and a clean, modern look\n- A satisfying match celebration with every solved level\n- Monthly and all-time online leaderboards: pick a display name, no account needed\n- Your best score is saved on your device\n- Music and sound effects you can switch off in Options\n- Quick rounds, perfect for a short break\n\nLuminomemo contains ads. An internet connection is only needed for the leaderboards; the game itself plays offline.",
+        "fr": "Luminomemo est un casse-tête de mémoire rapide et coloré. Étudiez le motif, puis reproduisez-le avant la fin du temps.\n\n## Comment jouer\n\n- Une grille de cubes colorés s'affiche pendant quelques secondes. Mémorisez-la.\n- Les cubes redeviennent blancs. Touchez chacun pour faire défiler les couleurs et reconstituer le motif.\n- Un doute ? Utilisez Peek pour revoir le motif (le chronomètre continue de tourner).\n- Reproduisez-le à temps pour marquer des points et passer au niveau suivant. Plus vous êtes rapide, plus vous marquez.\n\n## Caractéristiques\n\n- Des grilles qui passent de 2x2 à 4x4 au fil des niveaux\n- Quatre couleurs vives et un style épuré et moderne\n- Une célébration à chaque niveau réussi\n- Classements en ligne mensuel et de tous les temps : choisissez un pseudo, aucun compte requis\n- Votre meilleur score est enregistré sur votre appareil\n- Musique et effets sonores désactivables dans les options\n- Des parties rapides, parfaites pour une petite pause\n\nLuminomemo contient des publicités. Une connexion Internet n'est nécessaire que pour les classements ; le jeu lui-même fonctionne hors ligne."
       },
       "background": {
         "en": "Since this was my first game using Unity, I wanted to ease myself into learning the tools. I decided to create a simple memory game, one that, at the time, didn't really exist in its current form. In fact, I don't think anything quite like it exists even now.\n\nThis may be a project I revisit someday, or even donate to Unity for further development. Looking back at the code, I realize I did everything wrong (the camera placement was off, the X/Y/Z axes were incorrectly aligned), but despite all that, I managed to make the game work.\n\nGetting it to a polished state would take a lot of effort, but it's something I might return to in the future.",
@@ -486,38 +486,45 @@ window.SITE = {
       "links": [],
       "screenshots": [
         {
-          "img": "img/luminomemo-3.png",
+          "img": "img/luminomemo-screen-1.png",
           "caption": {
             "en": "Main menu",
             "fr": "Menu principal"
           }
         },
         {
-          "img": "img/luminomemo-4.png",
+          "img": "img/luminomemo-screen-2.png",
           "caption": {
-            "en": "Tutorial",
-            "fr": "Tutoriel"
+            "en": "Memorize the pattern",
+            "fr": "Mémorisez le motif"
           }
         },
         {
-          "img": "img/luminomemo-5.png",
+          "img": "img/luminomemo-screen-3.png",
           "caption": {
-            "en": "Remember this",
-            "fr": "Mémorisez ceci"
+            "en": "Rebuild it",
+            "fr": "Reproduisez-le"
           }
         },
         {
-          "img": "img/luminomemo-6.png",
+          "img": "img/luminomemo-screen-4.png",
           "caption": {
-            "en": "Easy level",
-            "fr": "Niveau facile"
+            "en": "Matched!",
+            "fr": "Réussi !"
           }
         },
         {
-          "img": "img/luminomemo-7.png",
+          "img": "img/luminomemo-screen-5.png",
           "caption": {
-            "en": "Medium level",
-            "fr": "Niveau moyen"
+            "en": "Bigger grids",
+            "fr": "Des grilles plus grandes"
+          }
+        },
+        {
+          "img": "img/luminomemo-screen-6.png",
+          "caption": {
+            "en": "Game over",
+            "fr": "Partie terminée"
           }
         }
       ],
