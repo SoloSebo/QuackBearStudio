@@ -119,8 +119,8 @@ window.SITE = {
     "header": "img/header.mp4",
     "headerStill": "img/header-still.jpg",
     "headline": {
-      "en": "Games and software and more for everyone",
-      "fr": "Des jeux, des logiciels et bien plus pour tout le monde"
+      "en": "Games and software for everyone",
+      "fr": "Des jeux, des logiciels pour tout le monde"
     },
     "welcomeTitle": {
       "en": "Welcome! I'm glad you've stopped by my little corner of the internet.",
@@ -217,38 +217,6 @@ window.SITE = {
     }
   },
   "projects": [
-    {
-      "slug": "wizards-always-learn",
-      "type": "game",
-      "title": "Wizards Always Learn",
-      "tagline": {
-        "en": "",
-        "fr": ""
-      },
-      "icon": "img/home-1.png",
-      "status": "wip",
-      "year": "",
-      "body": {
-        "en": "",
-        "fr": ""
-      },
-      "background": {
-        "en": "",
-        "fr": ""
-      },
-      "tools": {
-        "en": "",
-        "fr": ""
-      },
-      "release": {
-        "en": "",
-        "fr": ""
-      },
-      "links": [],
-      "screenshots": [],
-      "video": "",
-      "privacy": ""
-    },
     {
       "slug": "potato-dash",
       "type": "game",
@@ -416,20 +384,20 @@ window.SITE = {
         "en": "Your army is your weapon",
         "fr": "Votre armée est votre arme"
       },
-      "icon": "img/home-5.png",
+      "icon": "img/protect-the-king-icon.png",
       "status": "live",
-      "year": "",
+      "year": "2027",
       "body": {
         "en": "**Protect The King is a fast 2D multiplayer arena where your army is your weapon.**\n\nYou start alone. Run through the map and recruit wandering knights, and your army grows with every one you pick up. Then take on other kings:\n\n- **Bigger army wins.** When kings or knights clash, the larger army comes out on top. If both sides are equal, both fall. Grow fast, but don't get greedy.\n- **Command your troops.** Switch formations on the fly to charge, surround or defend. Your army answers with a battle shout and a stomp.\n- **Grab weapons.** Arrows, ballistas and catapults spawn around the map. Aim a catapult shot and watch the rock arc across the arena before it lands.\n- **Ride for your life.** Call your horse for a short burst of speed to dodge a fight or chase a rival.\n- **Make it yours.** Customize your king with crowns, heads, body colors and weapon skins, or hit Random.\n- **Chase the leaderboard.** Slay kings, crush knight chains and string kills together for streaks. Dying resets your streak.\n\nMatches are short and chaotic, and one good clash can swing the whole game. A quick tutorial gets you started in under a minute.\n\n## Controls\n\n- PC: move with the keyboard and aim and fire with the mouse.\n- Mobile: use the on-screen joystick and tap to fire.\n\nJoin a game from the menu, or host a private match for your friends.",
         "fr": "**Protect The King est une arène multijoueur 2D au rythme rapide où votre armée est votre arme.**\n\nVous commencez seul. Parcourez la carte et recrutez les chevaliers errants : votre armée grossit à chaque nouvelle recrue. Affrontez ensuite les autres rois :\n\n- **La plus grande armée gagne.** Quand des rois ou des chevaliers s'affrontent, l'armée la plus nombreuse l'emporte. Si les deux camps sont égaux, les deux tombent. Grandissez vite, mais ne soyez pas trop gourmand.\n- **Commandez vos troupes.** Changez de formation à la volée pour charger, encercler ou défendre. Votre armée répond par un cri de guerre en tapant du pied.\n- **Ramassez des armes.** Des flèches, des balistes et des catapultes apparaissent sur la carte. Visez avec une catapulte et regardez le rocher traverser l'arène avant de retomber.\n- **Galopez pour survivre.** Appelez votre cheval pour une brève pointe de vitesse, afin d'éviter un combat ou de poursuivre un rival.\n- **Personnalisez votre roi.** Couronnes, têtes, couleurs du corps et habillages d'armes, ou laissez faire le bouton Aléatoire.\n- **Grimpez au classement.** Terrassez des rois, brisez les chaînes de chevaliers et enchaînez les éliminations. Mourir remet votre série à zéro.\n\nLes parties sont courtes et chaotiques, et un seul bon affrontement peut tout renverser. Un tutoriel rapide vous lance en moins d'une minute.\n\n## Commandes\n\n- PC : déplacez-vous avec le clavier, visez et tirez avec la souris.\n- Mobile : utilisez la manette à l'écran et touchez pour tirer.\n\nRejoignez une partie depuis le menu, ou créez une partie privée pour vos amis."
       },
       "background": {
-        "en": "",
-        "fr": ""
+        "en": "I made this a few years ago, however I got stuck with the multiplayer part. With the help of Claude and Unity Claude Plugin, I was able to complete my dream of making a simple multiplayer game.",
+        "fr": "J'ai créé ce jeu il y a quelques années, lorsque Unity a lancé ses services multijoueurs. Grâce à l'aide de Claude et au plugin Unity Claude, j'ai pu réaliser mon rêve : créer un jeu multijoueur simple."
       },
       "tools": {
-        "en": "",
-        "fr": ""
+        "en": "Unity,\nUnity Leaderboards,\nUnity Multiplayer Services,\nUnity In-App-Purchase",
+        "fr": "Unity\nUnity Leaderboards\nUnity Multiplayer Services"
       },
       "release": {
         "en": "",
@@ -443,7 +411,7 @@ window.SITE = {
       ],
       "screenshots": [
         {
-          "img": "img/protect-the-king-7.png",
+          "img": "img/protect-the-king-cover.png",
           "caption": {
             "en": "Protect The King",
             "fr": "Protect The King"
@@ -493,15 +461,15 @@ window.SITE = {
       "type": "game",
       "title": "LuminoMemo",
       "tagline": {
-        "en": "A colorful memory trainer",
-        "fr": "Un entraîneur de mémoire tout en couleurs"
+        "en": "Memorize the colour pattern and rebuild it fast",
+        "fr": "Mémorisez le motif de couleurs et reproduisez-le vite"
       },
-      "icon": "img/home-6.png",
+      "icon": "img/luminomemo-icon.png",
       "status": "live",
-      "year": "",
+      "year": "2016",
       "body": {
-        "en": "Challenge your brain with this memory trainer. Luminomemo is a unique twist on an old classic.\n\nThe object is to replicate the tile pattern that is shown. The better you get, the harder the game! From the initial 4-tile board to a possible 16-tile board (if you make it that far), study the color sequence and tap away in this color frenzy! The faster you accomplish each level, the more points you score.\n\nForgot the pattern or tile color? You can peek, but watch out: the board will reset.\n\nHave fun working out your brain with Luminomemo!",
-        "fr": "Mettez votre cerveau au défi avec cet entraîneur de mémoire. Luminomemo est une version originale d'un grand classique.\n\nLe but est de reproduire la séquence de tuiles qui s'affiche. Plus vous devenez bon, plus le jeu devient difficile ! Du plateau initial de 4 tuiles jusqu'à un plateau possible de 16 tuiles (si vous allez jusque-là), étudiez la séquence de couleurs et tapez dans cette frénésie de couleurs ! Plus vous terminez chaque niveau rapidement, plus vous marquez de points.\n\nVous avez oublié la séquence ou la couleur d'une tuile ? Vous pouvez jeter un coup d'œil, mais attention : le plateau sera réinitialisé.\n\nAmusez-vous à faire travailler votre cerveau avec Luminomemo !"
+        "en": "Luminomemo is a fast, colourful memory puzzle. Study the pattern, then recreate it before the clock runs out.\n\n## How it works\n\n- A grid of coloured cubes is shown for a few seconds. Memorise it.\n- The cubes go blank. Tap each one to cycle through the colours and rebuild the pattern.\n- Not sure? Use Peek to look at the pattern again (the timer keeps running).\n- Match it in time to score points and move up a level. Faster matches score more.\n\n## Features\n\n- Grids that grow from 2x2 up to 4x4 as you level up\n- Four vivid cube colours and a clean, modern look\n- A satisfying match celebration with every solved level\n- Monthly and all-time online leaderboards: pick a display name, no account needed\n- Your best score is saved on your device\n- Music and sound effects you can switch off in Options\n- Quick rounds, perfect for a short break\n\nLuminomemo contains ads. An internet connection is only needed for the leaderboards; the game itself plays offline.",
+        "fr": "Luminomemo est un casse-tête de mémoire rapide et coloré. Étudiez le motif, puis reproduisez-le avant la fin du temps.\n\n## Comment jouer\n\n- Une grille de cubes colorés s'affiche pendant quelques secondes. Mémorisez-la.\n- Les cubes redeviennent blancs. Touchez chacun pour faire défiler les couleurs et reconstituer le motif.\n- Un doute ? Utilisez Peek pour revoir le motif (le chronomètre continue de tourner).\n- Reproduisez-le à temps pour marquer des points et passer au niveau suivant. Plus vous êtes rapide, plus vous marquez.\n\n## Caractéristiques\n\n- Des grilles qui passent de 2x2 à 4x4 au fil des niveaux\n- Quatre couleurs vives et un style épuré et moderne\n- Une célébration à chaque niveau réussi\n- Classements en ligne mensuel et de tous les temps : choisissez un pseudo, aucun compte requis\n- Votre meilleur score est enregistré sur votre appareil\n- Musique et effets sonores désactivables dans les options\n- Des parties rapides, parfaites pour une petite pause\n\nLuminomemo contient des publicités. Une connexion Internet n'est nécessaire que pour les classements ; le jeu lui-même fonctionne hors ligne."
       },
       "background": {
         "en": "Since this was my first game using Unity, I wanted to ease myself into learning the tools. I decided to create a simple memory game, one that, at the time, didn't really exist in its current form. In fact, I don't think anything quite like it exists even now.\n\nThis may be a project I revisit someday, or even donate to Unity for further development. Looking back at the code, I realize I did everything wrong (the camera placement was off, the X/Y/Z axes were incorrectly aligned), but despite all that, I managed to make the game work.\n\nGetting it to a polished state would take a lot of effort, but it's something I might return to in the future.",
@@ -515,41 +483,53 @@ window.SITE = {
         "en": "Released on Apple and Android",
         "fr": "Offert sur Apple et Android"
       },
-      "links": [],
+      "links": [
+        {
+          "kind": "google",
+          "url": "https://play.google.com/store/apps/details?id=com.quackbearstudio.luminomemo"
+        }
+      ],
       "screenshots": [
         {
-          "img": "img/luminomemo-3.png",
+          "img": "img/luminomemo-screen-1.png",
           "caption": {
             "en": "Main menu",
             "fr": "Menu principal"
           }
         },
         {
-          "img": "img/luminomemo-4.png",
+          "img": "img/luminomemo-screen-2.png",
           "caption": {
-            "en": "Tutorial",
-            "fr": "Tutoriel"
+            "en": "Memorize the pattern",
+            "fr": "Mémorisez le motif"
           }
         },
         {
-          "img": "img/luminomemo-5.png",
+          "img": "img/luminomemo-screen-3.png",
           "caption": {
-            "en": "Remember this",
-            "fr": "Mémorisez ceci"
+            "en": "Rebuild it",
+            "fr": "Reproduisez-le"
           }
         },
         {
-          "img": "img/luminomemo-6.png",
+          "img": "img/luminomemo-screen-4.png",
           "caption": {
-            "en": "Easy level",
-            "fr": "Niveau facile"
+            "en": "Matched!",
+            "fr": "Réussi !"
           }
         },
         {
-          "img": "img/luminomemo-7.png",
+          "img": "img/luminomemo-screen-5.png",
           "caption": {
-            "en": "Medium level",
-            "fr": "Niveau moyen"
+            "en": "Bigger grids",
+            "fr": "Des grilles plus grandes"
+          }
+        },
+        {
+          "img": "img/luminomemo-screen-6.png",
+          "caption": {
+            "en": "Game over",
+            "fr": "Partie terminée"
           }
         }
       ],
@@ -658,12 +638,7 @@ window.SITE = {
         "en": "",
         "fr": ""
       },
-      "links": [
-        {
-          "kind": "web",
-          "url": "https://todosoon.com"
-        }
-      ],
+      "links": [],
       "screenshots": [
         {
           "img": "img/todosoon-3.png",
@@ -804,8 +779,8 @@ window.SITE = {
         "fr": "Politique de confidentialité de Protect The King"
       },
       "body": {
-        "en": "Last updated: 13 December 2026\n\nLuminomemo (the \"Game\") is a memory puzzle game published by Quack Bear Studio (\"we\", \"us\"). This policy explains what information the Game handles, who handles it, and the choices you have. You can contact us at quackbearstudio@gmail.com.\n\nIn short: we do not ask for your name, email or any account. We do not sell, share, analyse or otherwise use your personal data, and we do not build profiles about you. The only data that leaves your device is (1) your leaderboard name and score, handled by Unity so the leaderboards work, and (2) technical and advertising data handled directly by our ad partner, and only if you agree to ads.\n\n## 1. Information the Game handles\n\nGame progress and settings: high score, level reached, total score, music/sound/frame-rate settings, your ad choice.\n\n- Why: So the Game remembers your progress and preferences.\n- Where it goes: Stored only on your device. We never receive it. Uninstalling the Game deletes it.\n\nLeaderboard data: the display name you choose (3-16 letters, numbers, - or _), your score, the level you reached, and a randomly generated anonymous player ID.\n\n- Why: To show the monthly and all-time leaderboards and your rank.\n- Where it goes: Sent to and stored by Unity Gaming Services (Unity Authentication and Leaderboards). Your display name, score and level are visible to other players on the leaderboard. Do not use your real name or anything that identifies you.\n\nTechnical data such as IP address, device model, operating system and app version.\n\n- Why: Needed by Unity's services to connect, prevent abuse and keep the service working.\n- Where it goes: Processed by Unity under its own privacy notice. We do not receive or use it.\n\nAdvertising data, only if you choose \"I agree to ads\": your device's advertising ID, IP address (and the approximate location derived from it), device and app details, and whether an ad was shown or tapped.\n\n- Why: To load, show and measure ads and to prevent fraud.\n- Where it goes: Collected directly by our ad partner Unity LevelPlay and the ad networks it works with, under their own privacy policies. If you decline, no ads are loaded and no advertising data is sent.\n\nThe Game does not collect your name, email address, phone number, contacts, photos, microphone or camera data, or precise location, and it does not require an account or password.\n\n## 2. What we do with your data\n\nWe do nothing with it. Quack Bear Studio does not use, analyse, sell, rent, share or profile any of the information described above for its own purposes. The leaderboard data is used only to display the leaderboards you chose to use. Unity and the ad partners act on their own as described in section 1; we only receive aggregated advertising revenue reports that do not identify you.\n\n## 3. Ads and your consent\n\nThe Game is free and is supported by a banner ad that appears when you use the Peek button. The first time you open the Game it asks whether you agree to ads. If you choose \"No thanks\", ads are never loaded and you can still play everything, including the leaderboards. You can change your choice at any time in Options > Ad & privacy choices. Your choice applies to ad data going forward; ad partners keep data they already received according to their own policies.\n\nYou can also reset or delete your advertising ID in your Android settings (Settings > Privacy > Ads), or opt out of personalised ads there.\n\n## 4. Third-party services\n\n- Unity Gaming Services (Authentication, Leaderboards): [https://unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy)\n- Unity LevelPlay (advertising) and its ad networks: [https://unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy), and the policies of the networks it uses\n- Google Play (store, payments and device services): [https://policies.google.com/privacy](https://policies.google.com/privacy)\n\n## 5. Children\n\nThe Game is not directed at children under 13 (or under 16 where local law sets that age). We do not knowingly collect personal data from children. If you believe a child has used the leaderboards or consented to ads, contact us and we will help remove it.\n\n## 6. Retention and deletion\n\nData on your device is removed when you uninstall the Game or clear its storage. Leaderboard entries remain until the monthly board resets (archived afterwards by Unity) or until deleted. To have your leaderboard entry and anonymous player ID deleted, email us at quackbearstudio@gmail.com with your display name and we will request its removal from Unity. Advertising data held by ad partners is governed by their policies.\n\n## 7. Your rights\n\nDepending on where you live (for example the EEA, UK, Switzerland, California and other US states) you may have the right to access, correct, delete or port your data, to object to or restrict processing, to withdraw consent at any time, and to lodge a complaint with your data protection authority. We do not sell or share personal information for cross-context behavioural advertising; any ad-related processing is done by our ad partner and only with your consent. Where the GDPR applies, our legal bases are your consent (ads) and our legitimate interest in running the leaderboards you choose to use. Because we hold no personal data ourselves beyond what appears on the leaderboard, most requests are best made to Unity or the ad partner directly, and we will help forward them.\n\n## 8. International transfers\n\nUnity and ad partners may process data in countries outside your own, including the United States. They use safeguards such as standard contractual clauses as described in their policies.\n\n## 9. Security\n\nData sent to Unity services is encrypted in transit. No system is perfectly secure, but we collect as little as possible so there is little to lose.\n\n## 10. Changes\n\nIf we change this policy, we will update the date above and, for material changes that affect ads, ask for your choice again in the Game.\n\n## 11. Contact\n\nQuack Bear Studio - quackbearstudio@gmail.com",
-        "fr": "Dernière mise à jour : 13 décembre 2026\n\nLuminomemo (le « Jeu ») est un jeu de casse-tête de mémoire publié par Quack Bear Studio (« nous »). La présente politique explique quelles informations le Jeu traite, qui les traite et les choix qui s'offrent à vous. Vous pouvez nous joindre à quackbearstudio@gmail.com.\n\nEn bref : nous ne demandons ni votre nom, ni votre courriel, ni aucun compte. Nous ne vendons, ne partageons, n'analysons ni n'utilisons autrement vos données personnelles, et nous ne créons pas de profils vous concernant. Les seules données qui quittent votre appareil sont (1) le nom et le pointage de votre classement, traités par Unity pour que les classements fonctionnent, et (2) des données techniques et publicitaires traitées directement par notre partenaire publicitaire, et seulement si vous acceptez les publicités.\n\n## 1. Informations traitées par le Jeu\n\nProgression et réglages du jeu : meilleur pointage, niveau atteint, pointage total, réglages de musique, de son et de fréquence d'images, votre choix concernant les publicités.\n\n- Pourquoi : pour que le Jeu se souvienne de votre progression et de vos préférences.\n- Où vont-elles : stockées uniquement sur votre appareil. Nous ne les recevons jamais. Désinstaller le Jeu les supprime.\n\nDonnées de classement : le nom d'affichage que vous choisissez (3 à 16 lettres, chiffres, - ou _), votre pointage, le niveau atteint et un identifiant de joueur anonyme généré aléatoirement.\n\n- Pourquoi : pour afficher les classements mensuel et de tous les temps, ainsi que votre rang.\n- Où vont-elles : envoyées à Unity Gaming Services (Unity Authentication et Leaderboards) et stockées par ce service. Votre nom d'affichage, votre pointage et votre niveau sont visibles par les autres joueurs dans le classement. N'utilisez pas votre vrai nom ni rien qui permette de vous identifier.\n\nDonnées techniques telles que l'adresse IP, le modèle de l'appareil, le système d'exploitation et la version de l'application.\n\n- Pourquoi : nécessaires aux services d'Unity pour se connecter, prévenir les abus et assurer le bon fonctionnement du service.\n- Où vont-elles : traitées par Unity conformément à son propre avis de confidentialité. Nous ne les recevons ni ne les utilisons.\n\nDonnées publicitaires, seulement si vous choisissez « J'accepte les publicités » : l'identifiant publicitaire de votre appareil, votre adresse IP (et la position approximative qui en est déduite), des détails sur l'appareil et l'application, et si une publicité a été affichée ou touchée.\n\n- Pourquoi : pour charger, afficher et mesurer les publicités et pour prévenir la fraude.\n- Où vont-elles : recueillies directement par notre partenaire publicitaire Unity LevelPlay et les réseaux publicitaires avec lesquels il travaille, selon leurs propres politiques de confidentialité. Si vous refusez, aucune publicité n'est chargée et aucune donnée publicitaire n'est envoyée.\n\nLe Jeu ne recueille ni votre nom, ni votre adresse courriel, ni votre numéro de téléphone, ni vos contacts, ni vos photos, ni les données de votre microphone ou de votre caméra, ni votre position précise, et il n'exige ni compte ni mot de passe.\n\n## 2. Ce que nous faisons de vos données\n\nNous n'en faisons rien. Quack Bear Studio n'utilise, n'analyse, ne vend, ne loue, ne partage ni ne profile aucune des informations décrites ci-dessus pour ses propres fins. Les données de classement servent uniquement à afficher les classements que vous avez choisi d'utiliser. Unity et les partenaires publicitaires agissent de leur côté comme décrit à la section 1; nous ne recevons que des rapports agrégés sur les revenus publicitaires, qui ne vous identifient pas.\n\n## 3. Publicités et votre consentement\n\nLe Jeu est gratuit et financé par une bannière publicitaire qui s'affiche lorsque vous utilisez le bouton Peek (jeter un coup d'œil). À la première ouverture du Jeu, on vous demande si vous acceptez les publicités. Si vous choisissez « Non merci », aucune publicité n'est jamais chargée et vous pouvez tout de même tout jouer, y compris les classements. Vous pouvez modifier votre choix en tout temps dans Options > Choix de publicité et de confidentialité. Votre choix s'applique aux données publicitaires à venir; les partenaires publicitaires conservent les données déjà reçues conformément à leurs propres politiques.\n\nVous pouvez aussi réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres Android (Paramètres > Confidentialité > Publicités), ou y refuser les publicités personnalisées.\n\n## 4. Services tiers\n\n- Unity Gaming Services (Authentication, Leaderboards) : [https://unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy)\n- Unity LevelPlay (publicité) et ses réseaux publicitaires : [https://unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy), ainsi que les politiques des réseaux qu'il utilise\n- Google Play (boutique, paiements et services de l'appareil) : [https://policies.google.com/privacy](https://policies.google.com/privacy)\n\n## 5. Enfants\n\nLe Jeu ne s'adresse pas aux enfants de moins de 13 ans (ou de moins de 16 ans lorsque la loi locale fixe cet âge). Nous ne recueillons pas sciemment de données personnelles d'enfants. Si vous croyez qu'un enfant a utilisé les classements ou consenti aux publicités, communiquez avec nous et nous vous aiderons à les faire supprimer.\n\n## 6. Conservation et suppression\n\nLes données sur votre appareil sont supprimées lorsque vous désinstallez le Jeu ou effacez son stockage. Les entrées de classement demeurent jusqu'à la réinitialisation du classement mensuel (archivées ensuite par Unity) ou jusqu'à leur suppression. Pour faire supprimer votre entrée de classement et votre identifiant de joueur anonyme, écrivez-nous à quackbearstudio@gmail.com en indiquant votre nom d'affichage et nous en demanderons le retrait à Unity. Les données publicitaires détenues par les partenaires publicitaires sont régies par leurs politiques.\n\n## 7. Vos droits\n\nSelon l'endroit où vous vivez (par exemple l'EEE, le Royaume-Uni, la Suisse, la Californie et d'autres États américains), vous pouvez avoir le droit d'accéder à vos données, de les corriger, de les supprimer ou de les transférer, de vous opposer au traitement ou de le restreindre, de retirer votre consentement en tout temps et de déposer une plainte auprès de votre autorité de protection des données. Nous ne vendons ni ne partageons de renseignements personnels à des fins de publicité comportementale intercontextuelle; tout traitement lié aux publicités est effectué par notre partenaire publicitaire et seulement avec votre consentement. Lorsque le RGPD s'applique, nos bases juridiques sont votre consentement (publicités) et notre intérêt légitime à exploiter les classements que vous choisissez d'utiliser. Comme nous ne détenons nous-mêmes aucune donnée personnelle en dehors de ce qui apparaît dans le classement, la plupart des demandes sont mieux adressées directement à Unity ou au partenaire publicitaire, et nous vous aiderons à les transmettre.\n\n## 8. Transferts internationaux\n\nUnity et les partenaires publicitaires peuvent traiter des données dans des pays autres que le vôtre, y compris les États-Unis. Ils utilisent des mesures de protection, comme des clauses contractuelles types, telles que décrites dans leurs politiques.\n\n## 9. Sécurité\n\nLes données envoyées aux services d'Unity sont chiffrées pendant leur transmission. Aucun système n'est parfaitement sûr, mais nous recueillons le moins de données possible : il y a donc très peu à perdre.\n\n## 10. Modifications\n\nSi nous modifions la présente politique, nous mettrons à jour la date ci-dessus et, pour les changements importants touchant les publicités, nous vous demanderons de nouveau votre choix dans le Jeu.\n\n## 11. Nous joindre\n\nQuack Bear Studio - quackbearstudio@gmail.com"
+        "en": "Last updated: 30 December 2026\n\nProtect The King IO (the \"Game\") is an online arena game published by Quack Bear Studio (\"we\", \"us\"). This policy covers the Android, web and PC versions. You can contact us at quackbearstudio@gmail.com.\n\nIn short: you can play as a guest. Signing in with Google is optional. Ads are optional: the mobile version offers rewarded ads only if you agree to them. We do not sell your data.\n\n## 1. Information the Game handles\n\n- A randomly generated player ID: to run online play, leaderboards and saves. Handled by Unity Gaming Services (Authentication).\n- Google sign-in, only if you choose it: a sign-in token that includes your Google account ID, name and email address, used to link your game account so your gold and weapons follow you. Handled by Google and Unity Authentication. We do not use your name or email for anything else.\n- Display name, score and king kills: shown in matches and on leaderboards (Unity Leaderboards). Other players can see them, so do not use your real name.\n- Gold balance, daily earnings and weapons unlocked with gold (signed-in players): saved in Unity Cloud Save.\n- Purchases of weapons: payment is processed by Google Play on Android and by Stripe on web and PC. We never receive your card details. Unity In-App Purchases handles product and ownership records.\n- Match data (position, army, actions) and technical data such as IP address, device model and app version: used by Unity's multiplayer services to connect players and keep the service working.\n- Rewarded ads (mobile version, only if you agree): see section 2.\n- Settings, appearance choices and gold not yet synced: stored on your device only.\n\n## 2. Ads\n\nThe mobile version can offer an optional video ad that rewards you with gold, at most once every 30 minutes. The Game asks for your consent first. Until you agree, the ad software is not started and no advertising data is collected. Ads only play when you press the button, never during a match. The web and PC versions show no ads.\n\nIf you agree, our ad partner Unity LevelPlay and the ad networks it works with (such as Unity Ads and ironSource) may collect your device's advertising ID, IP address (and the approximate location derived from it), device and app details, and information about the ads shown and how you interacted with them. They use this to show and measure ads and to prevent fraud, under their own privacy policies. We also save the time of your next available ad, on your device and, if you are signed in, in Unity Cloud Save.\n\nYou can turn ads off at any time in the Settings menu of the game (Rewarded ads: OFF). This applies from then on; restart the Game so the ad software is no longer running. You can also delete or reset your advertising ID in your device settings. Ad partners keep data they already received according to their own policies.\n\n## 3. Third parties\n\n- Unity: [https://unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy)\n- Unity LevelPlay, Unity Ads and ironSource (advertising): [https://unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy)\n- Google (sign-in and Google Play): [https://policies.google.com/privacy](https://policies.google.com/privacy)\n- Stripe (web and PC payments): [https://stripe.com/privacy](https://stripe.com/privacy)\n\n## 4. Children\n\nThe Game is not directed at children under 13 (or under 16 where local law sets that age). Contact us if you believe a child has given us data.\n\n## 5. Keeping and deleting data\n\nData is kept while your account exists. Signed-in players can use \"Delete account\" in the game menu, which deletes the account, the Google sign-in link and cloud-saved gold and weapon unlocks. Leaderboard entries are removed on request by email. Payment records may be kept by Google, Stripe and Unity where the law or their policies require it. Details: [Delete your data](https://www.quackbearstudio.com/protect-the-king/delete-data.html)\n\n## 6. Your rights\n\nDepending on where you live, you may have the right to access, correct, delete or export your data, to object to processing, and to complain to your data protection authority. We process this data to provide the game you asked to play, and advertising data only with your consent, which you can withdraw at any time. Email us to use these rights.\n\n## 7. International transfers and security\n\nUnity, Google, Stripe and ad partners may process data outside your country, including in the United States. Data is encrypted in transit.\n\n## 8. Changes\n\nWe will update the date above when this policy changes.",
+        "fr": "Dernière mise à jour : 30 décembre 2026\n\nProtect The King IO (le « Jeu ») est un jeu d'arène en ligne publié par Quack Bear Studio (« nous »). La présente politique couvre les versions Android, web et PC. Vous pouvez nous joindre à quackbearstudio@gmail.com.\n\nEn bref : vous pouvez jouer en tant qu'invité. La connexion avec Google est facultative. Les publicités sont facultatives : la version mobile propose des publicités récompensées seulement si vous les acceptez. Nous ne vendons pas vos données.\n\n## 1. Informations traitées par le Jeu\n\n- Un identifiant de joueur généré au hasard : pour le jeu en ligne, les classements et les sauvegardes. Traité par Unity Gaming Services (Authentication).\n- Connexion Google, seulement si vous la choisissez : un jeton de connexion contenant l'identifiant de votre compte Google, votre nom et votre adresse courriel, utilisé pour lier votre compte de jeu afin que votre or et vos armes vous suivent. Traité par Google et Unity Authentication. Nous n'utilisons pas votre nom ni votre courriel à d'autres fins.\n- Nom affiché, score et rois vaincus : montrés dans les parties et les classements (Unity Leaderboards). Les autres joueurs peuvent les voir ; n'utilisez donc pas votre vrai nom.\n- Solde d'or, gains quotidiens et armes débloquées avec l'or (joueurs connectés) : enregistrés dans Unity Cloud Save.\n- Achats d'armes : le paiement est traité par Google Play sur Android et par Stripe sur le web et PC. Nous ne recevons jamais les données de votre carte. Unity In-App Purchases gère les produits et les preuves d'achat.\n- Données de partie (position, armée, actions) et données techniques comme l'adresse IP, le modèle de l'appareil et la version de l'application : utilisées par les services multijoueurs d'Unity pour relier les joueurs et faire fonctionner le service.\n- Publicités récompensées (version mobile, seulement si vous acceptez) : voir la section 2.\n- Réglages, choix d'apparence et or non encore synchronisé : conservés uniquement sur votre appareil.\n\n## 2. Publicités\n\nLa version mobile peut proposer une publicité vidéo facultative qui vous donne de l'or, au plus une fois toutes les 30 minutes. Le Jeu demande d'abord votre consentement. Tant que vous n'avez pas accepté, le logiciel publicitaire n'est pas démarré et aucune donnée publicitaire n'est recueillie. Les publicités ne jouent que lorsque vous appuyez sur le bouton, jamais pendant une partie. Les versions web et PC n'affichent aucune publicité.\n\nSi vous acceptez, notre partenaire publicitaire Unity LevelPlay et les réseaux avec lesquels il travaille (comme Unity Ads et ironSource) peuvent recueillir l'identifiant publicitaire de votre appareil, votre adresse IP (et la position approximative qui en est déduite), des détails sur l'appareil et l'application, ainsi que des informations sur les publicités affichées et vos interactions avec elles. Ils s'en servent pour afficher et mesurer les publicités et prévenir la fraude, selon leurs propres politiques de confidentialité. Nous enregistrons aussi le moment de votre prochaine publicité disponible, sur votre appareil et, si vous êtes connecté, dans Unity Cloud Save.\n\nVous pouvez désactiver les publicités en tout temps dans le menu des paramètres du jeu (publicités récompensées : désactivées). Ce choix s'applique pour la suite ; redémarrez le Jeu pour que le logiciel publicitaire ne soit plus actif. Vous pouvez aussi supprimer ou réinitialiser votre identifiant publicitaire dans les paramètres de votre appareil. Les partenaires publicitaires conservent les données déjà reçues selon leurs propres politiques.\n\n## 3. Services tiers\n\n- Unity : [https://unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy)\n- Unity LevelPlay, Unity Ads et ironSource (publicité) : [https://unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy)\n- Google (connexion et Google Play) : [https://policies.google.com/privacy](https://policies.google.com/privacy)\n- Stripe (paiements web et PC) : [https://stripe.com/privacy](https://stripe.com/privacy)\n\n## 4. Enfants\n\nLe Jeu ne s'adresse pas aux enfants de moins de 13 ans (ou de moins de 16 ans lorsque la loi locale fixe cet âge). Contactez-nous si vous pensez qu'un enfant nous a transmis des données.\n\n## 5. Conservation et suppression des données\n\nLes données sont conservées tant que votre compte existe. Les joueurs connectés peuvent utiliser « Supprimer le compte » dans le menu du jeu, ce qui supprime le compte, le lien avec Google, ainsi que l'or et les armes sauvegardés dans le nuage. Les entrées des classements sont retirées sur demande par courriel. Les registres de paiement peuvent être conservés par Google, Stripe et Unity lorsque la loi ou leurs politiques l'exigent. Détails : [Supprimer vos données](https://www.quackbearstudio.com/protect-the-king/delete-data.html)\n\n## 6. Vos droits\n\nSelon votre lieu de résidence, vous pouvez avoir le droit d'accéder à vos données, de les corriger, de les supprimer ou de les exporter, de vous opposer à leur traitement et de porter plainte auprès de votre autorité de protection des données. Nous traitons ces données pour fournir le jeu auquel vous avez demandé à jouer, et les données publicitaires seulement avec votre consentement, que vous pouvez retirer en tout temps. Écrivez-nous pour exercer ces droits.\n\n## 7. Transferts internationaux et sécurité\n\nUnity, Google, Stripe et les partenaires publicitaires peuvent traiter des données hors de votre pays, notamment aux États-Unis. Les données sont chiffrées pendant leur transfert.\n\n## 8. Modifications\n\nNous mettrons à jour la date ci-dessus lorsque cette politique changera."
       }
     },
     {

@@ -466,7 +466,7 @@ window.SITE = {
       },
       "icon": "img/luminomemo-icon.png",
       "status": "live",
-      "year": "",
+      "year": "2016",
       "body": {
         "en": "Luminomemo is a fast, colourful memory puzzle. Study the pattern, then recreate it before the clock runs out.\n\n## How it works\n\n- A grid of coloured cubes is shown for a few seconds. Memorise it.\n- The cubes go blank. Tap each one to cycle through the colours and rebuild the pattern.\n- Not sure? Use Peek to look at the pattern again (the timer keeps running).\n- Match it in time to score points and move up a level. Faster matches score more.\n\n## Features\n\n- Grids that grow from 2x2 up to 4x4 as you level up\n- Four vivid cube colours and a clean, modern look\n- A satisfying match celebration with every solved level\n- Monthly and all-time online leaderboards: pick a display name, no account needed\n- Your best score is saved on your device\n- Music and sound effects you can switch off in Options\n- Quick rounds, perfect for a short break\n\nLuminomemo contains ads. An internet connection is only needed for the leaderboards; the game itself plays offline.",
         "fr": "Luminomemo est un casse-tête de mémoire rapide et coloré. Étudiez le motif, puis reproduisez-le avant la fin du temps.\n\n## Comment jouer\n\n- Une grille de cubes colorés s'affiche pendant quelques secondes. Mémorisez-la.\n- Les cubes redeviennent blancs. Touchez chacun pour faire défiler les couleurs et reconstituer le motif.\n- Un doute ? Utilisez Peek pour revoir le motif (le chronomètre continue de tourner).\n- Reproduisez-le à temps pour marquer des points et passer au niveau suivant. Plus vous êtes rapide, plus vous marquez.\n\n## Caractéristiques\n\n- Des grilles qui passent de 2x2 à 4x4 au fil des niveaux\n- Quatre couleurs vives et un style épuré et moderne\n- Une célébration à chaque niveau réussi\n- Classements en ligne mensuel et de tous les temps : choisissez un pseudo, aucun compte requis\n- Votre meilleur score est enregistré sur votre appareil\n- Musique et effets sonores désactivables dans les options\n- Des parties rapides, parfaites pour une petite pause\n\nLuminomemo contient des publicités. Une connexion Internet n'est nécessaire que pour les classements ; le jeu lui-même fonctionne hors ligne."
@@ -483,7 +483,12 @@ window.SITE = {
         "en": "Released on Apple and Android",
         "fr": "Offert sur Apple et Android"
       },
-      "links": [],
+      "links": [
+        {
+          "kind": "google",
+          "url": "https://play.google.com/store/apps/details?id=com.quackbearstudio.luminomemo"
+        }
+      ],
       "screenshots": [
         {
           "img": "img/luminomemo-screen-1.png",
@@ -633,12 +638,7 @@ window.SITE = {
         "en": "",
         "fr": ""
       },
-      "links": [
-        {
-          "kind": "web",
-          "url": "https://todosoon.com"
-        }
-      ],
+      "links": [],
       "screenshots": [
         {
           "img": "img/todosoon-3.png",
