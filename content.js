@@ -407,6 +407,10 @@ window.SITE = {
         {
           "kind": "itch",
           "url": "https://quackbearstudio.itch.io/protect-the-king-io"
+        },
+        {
+          "kind": "google",
+          "url": "https://play.google.com/store/apps/details?id=com.quackbearstudio.protectthekingio"
         }
       ],
       "screenshots": [
@@ -453,7 +457,7 @@ window.SITE = {
           }
         }
       ],
-      "video": "",
+      "video": "https://www.youtube.com/watch?v=H-I5wuHeyDI",
       "privacy": "protect-the-king-io-privacy-policy"
     },
     {

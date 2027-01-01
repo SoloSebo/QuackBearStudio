@@ -227,7 +227,7 @@ window.SITE = {
       },
       "icon": "img/home-3.png",
       "status": "live",
-      "year": "",
+      "year": "2016",
       "body": {
         "en": "In Potato Dash, take control of a fearless potato tumbling through the gritty, winding pipes beneath the city in this thrilling endless runner! Dodge treacherous obstacles, outrun pesky rats, slithering snakes, and other sewer-dwelling critters, and test your reflexes as you navigate an ever-changing underground maze. With every twist and turn, the stakes get higher. How far can this spunky spud roll before the pipes claim it? Dive in and find out!",
         "fr": "Dans Potato Dash, prenez les commandes d'une pomme de terre intrépide qui déboule dans les tuyaux sinueux et crasseux sous la ville, dans ce jeu de course sans fin palpitant ! Esquivez les obstacles sournois, distancez les rats agaçants, les serpents rampants et les autres bestioles des égouts, et mettez vos réflexes à l'épreuve dans un labyrinthe souterrain en constante évolution. À chaque tournant, les enjeux grimpent. Jusqu'où cette patate fougueuse pourra-t-elle rouler avant que les tuyaux ne l'engloutissent ? Plongez et découvrez-le !"
@@ -311,7 +311,7 @@ window.SITE = {
       },
       "icon": "img/home-4.png",
       "status": "live",
-      "year": "",
+      "year": "2019",
       "body": {
         "en": "Nostalgic about classic arcade games? Search no more: play like you used to and get the highest score.\n\n- 36 action-packed levels\n- Slow down time to get that perfect shot\n- Ricochet and get bonus points",
         "fr": "Nostalgique des jeux d'arcade classiques ? Cherchez ailleurs, c'est ici : jouez comme avant et décrochez le meilleur pointage.\n\n- 36 niveaux pleins d'action\n- Ralentissez le temps pour réussir le tir parfait\n- Faites ricocher vos tirs pour obtenir des points bonis"
@@ -407,6 +407,10 @@ window.SITE = {
         {
           "kind": "itch",
           "url": "https://quackbearstudio.itch.io/protect-the-king-io"
+        },
+        {
+          "kind": "google",
+          "url": "https://play.google.com/store/apps/details?id=com.quackbearstudio.protectthekingio"
         }
       ],
       "screenshots": [
@@ -453,7 +457,7 @@ window.SITE = {
           }
         }
       ],
-      "video": "",
+      "video": "https://www.youtube.com/watch?v=H-I5wuHeyDI",
       "privacy": "protect-the-king-io-privacy-policy"
     },
     {
@@ -466,7 +470,7 @@ window.SITE = {
       },
       "icon": "img/luminomemo-icon.png",
       "status": "live",
-      "year": "2016",
+      "year": "2014",
       "body": {
         "en": "Luminomemo is a fast, colourful memory puzzle. Study the pattern, then recreate it before the clock runs out.\n\n## How it works\n\n- A grid of coloured cubes is shown for a few seconds. Memorise it.\n- The cubes go blank. Tap each one to cycle through the colours and rebuild the pattern.\n- Not sure? Use Peek to look at the pattern again (the timer keeps running).\n- Match it in time to score points and move up a level. Faster matches score more.\n\n## Features\n\n- Grids that grow from 2x2 up to 4x4 as you level up\n- Four vivid cube colours and a clean, modern look\n- A satisfying match celebration with every solved level\n- Monthly and all-time online leaderboards: pick a display name, no account needed\n- Your best score is saved on your device\n- Music and sound effects you can switch off in Options\n- Quick rounds, perfect for a short break\n\nLuminomemo contains ads. An internet connection is only needed for the leaderboards; the game itself plays offline.",
         "fr": "Luminomemo est un casse-tête de mémoire rapide et coloré. Étudiez le motif, puis reproduisez-le avant la fin du temps.\n\n## Comment jouer\n\n- Une grille de cubes colorés s'affiche pendant quelques secondes. Mémorisez-la.\n- Les cubes redeviennent blancs. Touchez chacun pour faire défiler les couleurs et reconstituer le motif.\n- Un doute ? Utilisez Peek pour revoir le motif (le chronomètre continue de tourner).\n- Reproduisez-le à temps pour marquer des points et passer au niveau suivant. Plus vous êtes rapide, plus vous marquez.\n\n## Caractéristiques\n\n- Des grilles qui passent de 2x2 à 4x4 au fil des niveaux\n- Quatre couleurs vives et un style épuré et moderne\n- Une célébration à chaque niveau réussi\n- Classements en ligne mensuel et de tous les temps : choisissez un pseudo, aucun compte requis\n- Votre meilleur score est enregistré sur votre appareil\n- Musique et effets sonores désactivables dans les options\n- Des parties rapides, parfaites pour une petite pause\n\nLuminomemo contient des publicités. Une connexion Internet n'est nécessaire que pour les classements ; le jeu lui-même fonctionne hors ligne."
@@ -546,7 +550,7 @@ window.SITE = {
       },
       "icon": "img/home-7.png",
       "status": "retired",
-      "year": "2009",
+      "year": "2010",
       "body": {
         "en": "I created this game for my son, who at the time was 2 years old. I had originally developed the game in Corona SDK. I then moved the project over to Unity a few years later.\n\nABC's with Jake provides children between the ages of 1 and 6 with hours of educational fun as they learn their alphabet! This app is made up of three intuitive and interactive mini-games, each with a unique spin. Do you live in a bilingual or trilingual environment? ABC's with Jake allows children to choose from four languages: English, French, Spanish or Italian. Visually appealing and colorful graphics, a cute mascot, an instructive and easy-to-use interface and catchy tunes are the key ingredients that make this app an excellent one for stimulating learning and development.\n\n## Mini-game #1\n\n\"Practice ABC's\" lets the child touch and hear the letters of the alphabet. This practice level is the easiest of the three mini-games. Once the alphabet lesson is complete, your child will earn a gold star! Repeat the lesson and earn more stars!\n\n## Mini-game #2\n\n\"Catch ABC's\" has children controlling a school bus (by tilting the phone left and right) to catch the letters as they come down the road. Children are granted 2 gold stars once they catch them all! What's more, there are no obstacles on the road and children cannot \"drive off the screen\". The objective is for them to gather all the letters in a fun, encouraging way!\n\n## Mini-game #3\n\nIn \"Find ABC's\", Jake asks children to look for specific letters as they appear on the screen. Our mascot also cheers children on with every correct answer! The difficulty increases as children progress, and three gold stars are handed out once the level is complete! This final mini-game helps children identify and recognize the letters.",
         "fr": "J'ai créé ce jeu pour mon fils, qui avait alors 2 ans. Je l'avais d'abord développé avec Corona SDK, puis j'ai migré le projet vers Unity quelques années plus tard.\n\nABC's with Jake offre aux enfants de 1 à 6 ans des heures de plaisir éducatif pendant qu'ils apprennent leur alphabet ! Cette application comprend trois mini-jeux intuitifs et interactifs, chacun avec sa petite touche originale. Vivez-vous dans un environnement bilingue ou trilingue ? ABC's with Jake permet aux enfants de choisir parmi quatre langues : l'anglais, le français, l'espagnol ou l'italien. Des graphismes colorés et attrayants, une mascotte adorable, une interface instructive et facile à utiliser et des airs entraînants sont les ingrédients clés qui font de cette application un excellent outil pour stimuler l'apprentissage et le développement.\n\n## Mini-jeu n° 1\n\n« Practice ABC's » permet à l'enfant de toucher et d'entendre les lettres de l'alphabet. Ce niveau de pratique est le plus facile des trois mini-jeux. Une fois la leçon d'alphabet terminée, votre enfant gagne une étoile d'or ! Il peut refaire la leçon pour gagner d'autres étoiles !\n\n## Mini-jeu n° 2\n\nDans « Catch ABC's », les enfants conduisent un autobus scolaire (en inclinant le téléphone vers la gauche et la droite) pour attraper les lettres qui descendent la route. Ils obtiennent 2 étoiles d'or lorsqu'ils les ont toutes attrapées ! De plus, il n'y a aucun obstacle sur la route et les enfants ne peuvent pas « sortir de l'écran ». L'objectif est de ramasser toutes les lettres de façon amusante et encourageante !\n\n## Mini-jeu n° 3\n\nDans « Find ABC's », Jake demande aux enfants de chercher des lettres précises à mesure qu'elles apparaissent à l'écran. Notre mascotte les encourage aussi à chaque bonne réponse ! La difficulté augmente au fil de la progression, et trois étoiles d'or sont remises une fois le niveau terminé ! Ce dernier mini-jeu aide les enfants à identifier et à reconnaître les lettres."
